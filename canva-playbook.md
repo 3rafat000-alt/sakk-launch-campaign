@@ -52,7 +52,8 @@
 | `assets/logo/png/sakk-mark-lime-1024.png` | بديل PNG للرمز الليموني |
 | `assets/logo/png/sakk-mark-ink-1024.png` | بديل PNG للرمز الحبري |
 | `assets/logo/png/sakk-mark-white-1024.png` · `sakk-mark-black-1024.png` | طباعة بلون واحد |
-| `assets/card/sakk-card-front.svg` · `sakk-card-front-lime.svg` · `sakk-card-front-300dpi.png` | البطاقة الافتراضية في M04 — كما هي بلا تعديل |
+| `assets/card/sakk-card-front-lime.svg` | البطاقة الليمونية الرسمية — تُستخدم في M04 بعرض 580px كما هي بلا تعديل (قرار المالك 2026-12-25) |
+| `assets/card/sakk-card-front.svg` · `sakk-card-front-300dpi.png` | البطاقة الداكنة الرسمية — مرجع فقط |
 
 **ممنوع إعادة رسم الرمز بأشكال Canva أو تعديل الملف أو تغيير لونه أو ظلّه أو تدويره أو قلبه.**
 
