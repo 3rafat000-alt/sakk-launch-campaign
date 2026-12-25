@@ -1,0 +1,13 @@
+{
+  "name": "sakk-kripicard-feed",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "@kripicard image feed scraper + GitHub sync monitor for the SAKK launch campaign",
+  "scripts": {
+    "scrape": "node scrape.mjs",
+    "verify": "node scrape.mjs --verify",
+    "monitor": "node monitor.mjs",
+    "monitor:once": "node monitor.mjs --once"
+  }
+}
