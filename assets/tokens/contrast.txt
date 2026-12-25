@@ -1,0 +1,233 @@
+SAKK brand - WCAG 2.x contrast (computed by brand/src/contrast.py)
+thresholds: text >= 4.5 (normal size) ; graphic >= 3.0 ; info = no requirement
+forbidden = never used alone: needs a neutral border-strong outline or a non-colour mark
+
+=== primary #C8FF00 (owner document)
+
+theme  foreground                      fg       background          bg       kind       ratio  result
+dark   text                            #F4F4F0  bg                  #090A09  text       17.98  PASS
+dark   text                            #F4F4F0  surface             #171817  text       16.15  PASS
+dark   text                            #F4F4F0  surface-secondary   #202220  text       14.53  PASS
+dark   text-secondary                  #9DA29D  bg                  #090A09  text        7.64  PASS
+dark   text-secondary                  #9DA29D  surface             #171817  text        6.86  PASS
+dark   text-secondary                  #9DA29D  surface-secondary   #202220  text        6.17  PASS
+dark   text-muted                      #606560  bg                  #090A09  text        3.33  FAIL (large text only)
+dark   text-muted                      #606560  surface             #171817  text        2.99  FAIL
+dark   text-muted                      #606560  surface-secondary   #202220  text        2.69  FAIL
+dark   text-muted-readable             #868B86  bg                  #090A09  text        5.71  PASS
+dark   text-muted-readable             #868B86  surface             #171817  text        5.13  PASS
+dark   text-muted-readable             #868B86  surface-secondary   #202220  text        4.62  PASS
+dark   on-primary                      #090A09  primary             #C8FF00  text       16.77  PASS
+dark   on-primary                      #090A09  primary-hover       #D9FF54  text       17.36  PASS
+dark   on-primary-active               #F4F4F0  primary-active      #28310D  text       12.40  PASS
+dark   success                         #5FD98A  success-surface     #10261A  text        8.96  PASS
+dark   success                         #5FD98A  bg                  #090A09  text       11.12  PASS
+dark   success                         #5FD98A  surface             #171817  text        9.99  PASS
+dark   success                         #5FD98A  surface-secondary   #202220  text        8.98  PASS
+dark   text                            #F4F4F0  success-surface     #10261A  text       14.49  PASS
+dark   warning                         #F5B83D  warning-surface     #2B2110  text        8.89  PASS
+dark   warning                         #F5B83D  bg                  #090A09  text       11.15  PASS
+dark   warning                         #F5B83D  surface             #171817  text       10.01  PASS
+dark   warning                         #F5B83D  surface-secondary   #202220  text        9.00  PASS
+dark   text                            #F4F4F0  warning-surface     #2B2110  text       14.34  PASS
+dark   danger                          #FF7A70  danger-surface      #2E1614  text        6.66  PASS
+dark   danger                          #FF7A70  bg                  #090A09  text        7.81  PASS
+dark   danger                          #FF7A70  surface             #171817  text        7.01  PASS
+dark   danger                          #FF7A70  surface-secondary   #202220  text        6.31  PASS
+dark   text                            #F4F4F0  danger-surface      #2E1614  text       15.35  PASS
+dark   info                            #7DB8FF  info-surface        #111F30  text        8.06  PASS
+dark   info                            #7DB8FF  bg                  #090A09  text        9.61  PASS
+dark   info                            #7DB8FF  surface             #171817  text        8.62  PASS
+dark   info                            #7DB8FF  surface-secondary   #202220  text        7.76  PASS
+dark   text                            #F4F4F0  info-surface        #111F30  text       15.09  PASS
+dark   focus                           #F4F4F0  bg                  #090A09  graphic    17.98  PASS
+dark   border-strong                   #6E726E  bg                  #090A09  graphic     4.06  PASS
+dark   border                          #303330  bg                  #090A09  info        1.55  -
+dark   text-disabled                   #606560  bg                  #090A09  info        3.33  -
+dark   focus                           #F4F4F0  surface             #171817  graphic    16.15  PASS
+dark   border-strong                   #6E726E  surface             #171817  graphic     3.64  PASS
+dark   border                          #303330  surface             #171817  info        1.39  -
+dark   text-disabled                   #606560  surface             #171817  info        2.99  -
+dark   focus                           #F4F4F0  surface-secondary   #202220  graphic    14.53  PASS
+dark   border-strong                   #6E726E  surface-secondary   #202220  graphic     3.28  PASS
+dark   border                          #303330  surface-secondary   #202220  info        1.25  -
+dark   text-disabled                   #606560  surface-secondary   #202220  info        2.69  -
+light  text                            #090A09  bg                  #F6F6F2  text       18.30  PASS
+light  text                            #090A09  surface             #FFFFFF  text       19.83  PASS
+light  text                            #090A09  surface-secondary   #ECEDE8  text       16.85  PASS
+light  text-secondary                  #4C514C  bg                  #F6F6F2  text        7.49  PASS
+light  text-secondary                  #4C514C  surface             #FFFFFF  text        8.11  PASS
+light  text-secondary                  #4C514C  surface-secondary   #ECEDE8  text        6.89  PASS
+light  text-muted                      #606560  bg                  #F6F6F2  text        5.49  PASS
+light  text-muted                      #606560  surface             #FFFFFF  text        5.95  PASS
+light  text-muted                      #606560  surface-secondary   #ECEDE8  text        5.06  PASS
+light  text-muted-readable             #606560  bg                  #F6F6F2  text        5.49  PASS
+light  text-muted-readable             #606560  surface             #FFFFFF  text        5.95  PASS
+light  text-muted-readable             #606560  surface-secondary   #ECEDE8  text        5.06  PASS
+light  on-primary                      #090A09  primary             #C8FF00  text       16.77  PASS
+light  on-primary                      #090A09  primary-hover       #B8EB00  text       14.09  PASS
+light  on-primary-active               #090A09  primary-active      #F0FFB8  text       18.60  PASS
+light  success                         #0F6B36  success-surface     #E3F4EA  text        5.79  PASS
+light  success                         #0F6B36  bg                  #F6F6F2  text        6.10  PASS
+light  success                         #0F6B36  surface             #FFFFFF  text        6.61  PASS
+light  success                         #0F6B36  surface-secondary   #ECEDE8  text        5.62  PASS
+light  text                            #090A09  success-surface     #E3F4EA  text       17.37  PASS
+light  warning                         #744A00  warning-surface     #FBF0D6  text        6.81  PASS
+light  warning                         #744A00  bg                  #F6F6F2  text        7.12  PASS
+light  warning                         #744A00  surface             #FFFFFF  text        7.71  PASS
+light  warning                         #744A00  surface-secondary   #ECEDE8  text        6.56  PASS
+light  text                            #090A09  warning-surface     #FBF0D6  text       17.50  PASS
+light  danger                          #A8231A  danger-surface      #FBE7E5  text        6.05  PASS
+light  danger                          #A8231A  bg                  #F6F6F2  text        6.64  PASS
+light  danger                          #A8231A  surface             #FFFFFF  text        7.19  PASS
+light  danger                          #A8231A  surface-secondary   #ECEDE8  text        6.11  PASS
+light  text                            #090A09  danger-surface      #FBE7E5  text       16.68  PASS
+light  info                            #0A579E  info-surface        #E4F0FB  text        6.33  PASS
+light  info                            #0A579E  bg                  #F6F6F2  text        6.75  PASS
+light  info                            #0A579E  surface             #FFFFFF  text        7.32  PASS
+light  info                            #0A579E  surface-secondary   #ECEDE8  text        6.22  PASS
+light  text                            #090A09  info-surface        #E4F0FB  text       17.14  PASS
+light  focus                           #090A09  bg                  #F6F6F2  graphic    18.30  PASS
+light  border-strong                   #7C807B  bg                  #F6F6F2  graphic     3.71  PASS
+light  border                          #D8DAD4  bg                  #F6F6F2  info        1.30  -
+light  text-disabled                   #858985  bg                  #F6F6F2  info        3.28  -
+light  focus                           #090A09  surface             #FFFFFF  graphic    19.83  PASS
+light  border-strong                   #7C807B  surface             #FFFFFF  graphic     4.01  PASS
+light  border                          #D8DAD4  surface             #FFFFFF  info        1.41  -
+light  text-disabled                   #858985  surface             #FFFFFF  info        3.55  -
+light  focus                           #090A09  surface-secondary   #ECEDE8  graphic    16.85  PASS
+light  border-strong                   #7C807B  surface-secondary   #ECEDE8  graphic     3.41  PASS
+light  border                          #D8DAD4  surface-secondary   #ECEDE8  info        1.20  -
+light  text-disabled                   #858985  surface-secondary   #ECEDE8  info        3.02  -
+dark   primary                         #C8FF00  bg                  #090A09  text       16.77  PASS
+dark   primary                         #C8FF00  surface             #171817  text       15.06  PASS
+dark   primary                         #C8FF00  surface-secondary   #202220  text       13.55  PASS
+light  primary                         #C8FF00  bg                  #F6F6F2  forbidden   1.09  FORBIDDEN ALONE
+light  primary                         #C8FF00  surface             #FFFFFF  forbidden   1.18  FORBIDDEN ALONE
+light  primary                         #C8FF00  surface-secondary   #ECEDE8  forbidden   1.00  FORBIDDEN ALONE
+light  border-strong                   #7C807B  primary             #C8FF00  graphic     3.40  PASS
+light  on-primary                      #090A09  primary             #C8FF00  graphic    16.77  PASS
+logo   logo lime                       #C8FF00  ink                 #090A09  graphic    16.77  PASS
+logo   logo ink                        #090A09  lime tile           #C8FF00  graphic    16.77  PASS
+logo   logo ink                        #090A09  white               #FFFFFF  graphic    19.83  PASS
+logo   logo ink                        #090A09  paper               #F4F4F0  graphic    17.98  PASS
+logo   logo white                      #FFFFFF  black               #000000  graphic    21.00  PASS
+logo   logo black                      #000000  white               #FFFFFF  graphic    21.00  PASS
+logo   lime on white (FORBIDDEN use)   #C8FF00  white               #FFFFFF  info        1.18  -
+
+pairs: 109   failing: 3
+
+=== primary #B6FF00 (logo image reading)
+
+theme  foreground                      fg       background          bg       kind       ratio  result
+dark   text                            #F4F4F0  bg                  #090A09  text       17.98  PASS
+dark   text                            #F4F4F0  surface             #171817  text       16.15  PASS
+dark   text                            #F4F4F0  surface-secondary   #202220  text       14.53  PASS
+dark   text-secondary                  #9DA29D  bg                  #090A09  text        7.64  PASS
+dark   text-secondary                  #9DA29D  surface             #171817  text        6.86  PASS
+dark   text-secondary                  #9DA29D  surface-secondary   #202220  text        6.17  PASS
+dark   text-muted                      #606560  bg                  #090A09  text        3.33  FAIL (large text only)
+dark   text-muted                      #606560  surface             #171817  text        2.99  FAIL
+dark   text-muted                      #606560  surface-secondary   #202220  text        2.69  FAIL
+dark   text-muted-readable             #868B86  bg                  #090A09  text        5.71  PASS
+dark   text-muted-readable             #868B86  surface             #171817  text        5.13  PASS
+dark   text-muted-readable             #868B86  surface-secondary   #202220  text        4.62  PASS
+dark   on-primary                      #090A09  primary             #B6FF00  text       16.33  PASS
+dark   on-primary                      #090A09  primary-hover       #CDFF52  text       17.02  PASS
+dark   on-primary-active               #F4F4F0  primary-active      #253108  text       12.52  PASS
+dark   success                         #5FD98A  success-surface     #10261A  text        8.96  PASS
+dark   success                         #5FD98A  bg                  #090A09  text       11.12  PASS
+dark   success                         #5FD98A  surface             #171817  text        9.99  PASS
+dark   success                         #5FD98A  surface-secondary   #202220  text        8.98  PASS
+dark   text                            #F4F4F0  success-surface     #10261A  text       14.49  PASS
+dark   warning                         #F5B83D  warning-surface     #2B2110  text        8.89  PASS
+dark   warning                         #F5B83D  bg                  #090A09  text       11.15  PASS
+dark   warning                         #F5B83D  surface             #171817  text       10.01  PASS
+dark   warning                         #F5B83D  surface-secondary   #202220  text        9.00  PASS
+dark   text                            #F4F4F0  warning-surface     #2B2110  text       14.34  PASS
+dark   danger                          #FF7A70  danger-surface      #2E1614  text        6.66  PASS
+dark   danger                          #FF7A70  bg                  #090A09  text        7.81  PASS
+dark   danger                          #FF7A70  surface             #171817  text        7.01  PASS
+dark   danger                          #FF7A70  surface-secondary   #202220  text        6.31  PASS
+dark   text                            #F4F4F0  danger-surface      #2E1614  text       15.35  PASS
+dark   info                            #7DB8FF  info-surface        #111F30  text        8.06  PASS
+dark   info                            #7DB8FF  bg                  #090A09  text        9.61  PASS
+dark   info                            #7DB8FF  surface             #171817  text        8.62  PASS
+dark   info                            #7DB8FF  surface-secondary   #202220  text        7.76  PASS
+dark   text                            #F4F4F0  info-surface        #111F30  text       15.09  PASS
+dark   focus                           #F4F4F0  bg                  #090A09  graphic    17.98  PASS
+dark   border-strong                   #6E726E  bg                  #090A09  graphic     4.06  PASS
+dark   border                          #303330  bg                  #090A09  info        1.55  -
+dark   text-disabled                   #606560  bg                  #090A09  info        3.33  -
+dark   focus                           #F4F4F0  surface             #171817  graphic    16.15  PASS
+dark   border-strong                   #6E726E  surface             #171817  graphic     3.64  PASS
+dark   border                          #303330  surface             #171817  info        1.39  -
+dark   text-disabled                   #606560  surface             #171817  info        2.99  -
+dark   focus                           #F4F4F0  surface-secondary   #202220  graphic    14.53  PASS
+dark   border-strong                   #6E726E  surface-secondary   #202220  graphic     3.28  PASS
+dark   border                          #303330  surface-secondary   #202220  info        1.25  -
+dark   text-disabled                   #606560  surface-secondary   #202220  info        2.69  -
+light  text                            #090A09  bg                  #F6F6F2  text       18.30  PASS
+light  text                            #090A09  surface             #FFFFFF  text       19.83  PASS
+light  text                            #090A09  surface-secondary   #ECEDE8  text       16.85  PASS
+light  text-secondary                  #4C514C  bg                  #F6F6F2  text        7.49  PASS
+light  text-secondary                  #4C514C  surface             #FFFFFF  text        8.11  PASS
+light  text-secondary                  #4C514C  surface-secondary   #ECEDE8  text        6.89  PASS
+light  text-muted                      #606560  bg                  #F6F6F2  text        5.49  PASS
+light  text-muted                      #606560  surface             #FFFFFF  text        5.95  PASS
+light  text-muted                      #606560  surface-secondary   #ECEDE8  text        5.06  PASS
+light  text-muted-readable             #606560  bg                  #F6F6F2  text        5.49  PASS
+light  text-muted-readable             #606560  surface             #FFFFFF  text        5.95  PASS
+light  text-muted-readable             #606560  surface-secondary   #ECEDE8  text        5.06  PASS
+light  on-primary                      #090A09  primary             #B6FF00  text       16.33  PASS
+light  on-primary                      #090A09  primary-hover       #A7EB00  text       13.72  PASS
+light  on-primary-active               #090A09  primary-active      #EBFFB8  text       18.44  PASS
+light  success                         #0F6B36  success-surface     #E3F4EA  text        5.79  PASS
+light  success                         #0F6B36  bg                  #F6F6F2  text        6.10  PASS
+light  success                         #0F6B36  surface             #FFFFFF  text        6.61  PASS
+light  success                         #0F6B36  surface-secondary   #ECEDE8  text        5.62  PASS
+light  text                            #090A09  success-surface     #E3F4EA  text       17.37  PASS
+light  warning                         #744A00  warning-surface     #FBF0D6  text        6.81  PASS
+light  warning                         #744A00  bg                  #F6F6F2  text        7.12  PASS
+light  warning                         #744A00  surface             #FFFFFF  text        7.71  PASS
+light  warning                         #744A00  surface-secondary   #ECEDE8  text        6.56  PASS
+light  text                            #090A09  warning-surface     #FBF0D6  text       17.50  PASS
+light  danger                          #A8231A  danger-surface      #FBE7E5  text        6.05  PASS
+light  danger                          #A8231A  bg                  #F6F6F2  text        6.64  PASS
+light  danger                          #A8231A  surface             #FFFFFF  text        7.19  PASS
+light  danger                          #A8231A  surface-secondary   #ECEDE8  text        6.11  PASS
+light  text                            #090A09  danger-surface      #FBE7E5  text       16.68  PASS
+light  info                            #0A579E  info-surface        #E4F0FB  text        6.33  PASS
+light  info                            #0A579E  bg                  #F6F6F2  text        6.75  PASS
+light  info                            #0A579E  surface             #FFFFFF  text        7.32  PASS
+light  info                            #0A579E  surface-secondary   #ECEDE8  text        6.22  PASS
+light  text                            #090A09  info-surface        #E4F0FB  text       17.14  PASS
+light  focus                           #090A09  bg                  #F6F6F2  graphic    18.30  PASS
+light  border-strong                   #7C807B  bg                  #F6F6F2  graphic     3.71  PASS
+light  border                          #D8DAD4  bg                  #F6F6F2  info        1.30  -
+light  text-disabled                   #858985  bg                  #F6F6F2  info        3.28  -
+light  focus                           #090A09  surface             #FFFFFF  graphic    19.83  PASS
+light  border-strong                   #7C807B  surface             #FFFFFF  graphic     4.01  PASS
+light  border                          #D8DAD4  surface             #FFFFFF  info        1.41  -
+light  text-disabled                   #858985  surface             #FFFFFF  info        3.55  -
+light  focus                           #090A09  surface-secondary   #ECEDE8  graphic    16.85  PASS
+light  border-strong                   #7C807B  surface-secondary   #ECEDE8  graphic     3.41  PASS
+light  border                          #D8DAD4  surface-secondary   #ECEDE8  info        1.20  -
+light  text-disabled                   #858985  surface-secondary   #ECEDE8  info        3.02  -
+dark   primary                         #B6FF00  bg                  #090A09  text       16.33  PASS
+dark   primary                         #B6FF00  surface             #171817  text       14.66  PASS
+dark   primary                         #B6FF00  surface-secondary   #202220  text       13.19  PASS
+light  primary                         #B6FF00  bg                  #F6F6F2  forbidden   1.12  FORBIDDEN ALONE
+light  primary                         #B6FF00  surface             #FFFFFF  forbidden   1.21  FORBIDDEN ALONE
+light  primary                         #B6FF00  surface-secondary   #ECEDE8  forbidden   1.03  FORBIDDEN ALONE
+light  border-strong                   #7C807B  primary             #B6FF00  graphic     3.31  PASS
+light  on-primary                      #090A09  primary             #B6FF00  graphic    16.33  PASS
+logo   logo lime                       #B6FF00  ink                 #090A09  graphic    16.33  PASS
+logo   logo ink                        #090A09  lime tile           #B6FF00  graphic    16.33  PASS
+logo   logo ink                        #090A09  white               #FFFFFF  graphic    19.83  PASS
+logo   logo ink                        #090A09  paper               #F4F4F0  graphic    17.98  PASS
+logo   logo white                      #FFFFFF  black               #000000  graphic    21.00  PASS
+logo   logo black                      #000000  white               #FFFFFF  graphic    21.00  PASS
+logo   lime on white (FORBIDDEN use)   #B6FF00  white               #FFFFFF  info        1.21  -
+
+pairs: 109   failing: 3

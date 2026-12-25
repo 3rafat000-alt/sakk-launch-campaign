@@ -1,0 +1,96 @@
+{
+  "$description": "SAKK non-colour scale (space, radius, size, motion, font, status words) plus colour DERIVATIONS and a small block of proposed colour extensions. Hand-kept data; brand/tokens/sakk-brand.tokens.json stays the only source of colour values. Lives in brand/scale/ (not brand/tokens/) because brand/src/build.py deletes brand/tokens/ on every regeneration (ADR-044-02 names brand/tokens/sakk-scale.tokens.json).",
+  "derived-colours": {
+    "note": "Variable -> name of a value in themes.<theme> of the brand source. Never a hand-copied hex.",
+    "map": {
+      "--sk-color-action-disabled-bg": "surface-secondary",
+      "--sk-color-action-danger": "danger",
+      "--sk-color-status-neutral-fg": "text-secondary",
+      "--sk-color-status-neutral-bg": "surface-secondary",
+      "--sk-color-chart-grid": "border",
+      "--sk-color-chart-2": "info",
+      "--sk-color-chart-4": "warning"
+    }
+  },
+  "colour-extensions": {
+    "origin": "proposed - needs design-lead/owner approval",
+    "note": "Hues the brand source does not have, plus (Phase 3 convergence, REQ-20261209-5) action-link / text-on-danger / chart-1 whose light values must differ from the dark derivation and are contrast-measured per theme. Contrast is tested like the brand values.",
+    "themes": {
+      "dark": {
+        "--sk-color-status-review-fg": "#C4A6FF",
+        "--sk-color-status-review-bg": "#221B33",
+        "--sk-color-chart-3": "#C4A6FF",
+        "--sk-color-chart-5": "#4FD1C5",
+        "--sk-color-chart-6": "#FF8FB1",
+        "--sk-color-action-link": "#C8FF00",
+        "--sk-color-text-on-danger": "#090A09",
+        "--sk-color-chart-1": "#C8FF00"
+      },
+      "light": {
+        "--sk-color-status-review-fg": "#5B3FA6",
+        "--sk-color-status-review-bg": "#EEE8FB",
+        "--sk-color-chart-3": "#5B3FA6",
+        "--sk-color-chart-5": "#0F766E",
+        "--sk-color-chart-6": "#A3265E",
+        "--sk-color-action-link": "#3F5200",
+        "--sk-color-text-on-danger": "#FFFFFF",
+        "--sk-color-chart-1": "#4D6600"
+      }
+    }
+  },
+  "space": [4, 8, 12, 16, 20, 24, 32, 48],
+  "radius": { "xs": 4, "chip": 8, "control": 12, "card": 16, "sheet": 24, "pill": 999 },
+  "size": { "touchTarget": 48, "buttonSm": 36, "buttonMd": 44, "buttonLg": 52, "focusRing": 2, "focusOffset": 2 },
+  "motion": {
+    "fast": 120,
+    "base": 200,
+    "slow": 320,
+    "easeStandard": "cubic-bezier(0.2,0,0,1)",
+    "easeExit": "cubic-bezier(0.4,0,1,1)",
+    "reducedMotion": 0
+  },
+  "font": {
+    "family": ["IBM Plex Sans Arabic", "IBM Plex Sans", "Segoe UI", "Tahoma", "system-ui", "sans-serif"],
+    "weights": [400, 500, 600, 700],
+    "scale": {
+      "caption": [12, 1.5],
+      "bodySm": [14, 1.5714],
+      "body": [16, 1.625],
+      "titleSm": [18, 1.4444],
+      "title": [20, 1.4],
+      "headline": [24, 1.3333],
+      "display": [32, 1.25],
+      "figure": [20, 1.4],
+      "figureLg": [44, 1.25]
+    }
+  },
+  "transactionStatus": {
+    "completed": { "tone": "success", "icon": "check-circle", "ar": "مكتملة" },
+    "pending": { "tone": "warning", "icon": "clock", "ar": "قيد الانتظار" },
+    "processing": { "tone": "info", "icon": "refresh", "ar": "قيد التنفيذ" },
+    "failed": { "tone": "danger", "icon": "x-circle", "ar": "لم تكتمل" },
+    "rejected": { "tone": "danger", "icon": "ban", "ar": "مرفوضة" },
+    "cancelled": { "tone": "neutral", "icon": "minus-circle", "ar": "أُلغيت" },
+    "underReview": { "tone": "review", "icon": "eye", "ar": "قيد المراجعة" },
+    "reversed": { "tone": "neutral", "icon": "undo", "ar": "معكوس" },
+    "refunded": { "tone": "info", "icon": "refund", "ar": "مسترد" }
+  },
+  "statusAliases": {
+    "note": "Other spellings of the same state (cards, KYC, reviews). Each has its own Arabic word, so no English reaches an end user. Display only.",
+    "unknown": "حالة أخرى",
+    "empty": "—",
+    "map": {
+      "success": { "status": "completed", "ar": "ناجحة" },
+      "succeeded": { "status": "completed", "ar": "ناجحة" },
+      "approved": { "status": "completed", "ar": "موافَق عليها" },
+      "paid": { "status": "completed", "ar": "مدفوعة" },
+      "active": { "status": "completed", "ar": "نشطة" },
+      "declined": { "status": "rejected", "ar": "مرفوضة" },
+      "canceled": { "status": "cancelled", "ar": "ملغاة" },
+      "under_review": { "status": "underReview", "ar": "قيد المراجعة" },
+      "review": { "status": "underReview", "ar": "قيد المراجعة" },
+      "in_review": { "status": "underReview", "ar": "قيد المراجعة" },
+      "underreview": { "status": "underReview", "ar": "قيد المراجعة" }
+    }
+  }
+}
