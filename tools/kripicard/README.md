@@ -6,6 +6,7 @@
 |---|---|
 | `scrape.mjs` | يفتح `https://x.com/kripicard/media` في متصفح Chrome الحقيقي عبر أداة `browse` (إضافة OpenCode Browse)، يمرّر حتى نهاية الشبكة، يحمّل **كل الصور** من CDN X بجودة `large` (2048px)، ويكتب `kripicard-feed/media.json` ببصمة SHA-256 وأبعاد وحجم كل صورة. يستأنف من حيث توقف (لا يعيد تحميل الموجود). |
 | `monitor.mjs` | مراقبة مؤتمتة: يشغّل `scrape.mjs` كل مدة (افتراضياً 900 ثانية = 15 دقيقة)، وعند وجود صور جديدة يضيفها إلى Git ثم يعمل `commit` و`push` تلقائياً إلى GitHub. |
+| `build_image_prompts.py` | يولّد `image-prompts/` — ملف برمبت مستقل لكل صورة (671 ملفاً) يحتوي تفاصيل الصورة + القواعد الكاملة لهوية صكّ + بوابة القبول + التسليم، مع `index.csv` و`README.md`. التشغيل: `python3 tools/kripicard/build_image_prompts.py` من جذر الريبو. |
 
 ## المتطلبات
 

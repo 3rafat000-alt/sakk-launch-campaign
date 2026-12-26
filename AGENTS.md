@@ -24,8 +24,9 @@
 9. `references/README.md` — المراجع البصرية وما يُؤخذ من كل واحدة.
 10. `monthly-plan.md` · `content-calendar.csv` · `publishing-playbook.md` — الخطة الشهرية وآلية النشر على X وInstagram وFacebook.
 11. `kripicard-feed/ANALYSIS.md` — تحليل مصدر التغذية البصري `@kripicard` (671 صورة) وما يُؤخذ منه وما لا يُؤخذ.
-12. `assets/` وفق الحاجة.
-13. `tools/kripicard/README.md` — سكربتا السحب والمراقبة (`scrape.mjs` · `monitor.mjs`).
+12. `image-prompts/README.md` و`image-prompts/index.csv` — **نظام برمبت مستقل لكل صورة** (671 ملف `.md` يحتوي القواعد كاملة بلا إحالة خارجية).
+13. `assets/` وفق الحاجة.
+14. `tools/kripicard/README.md` — سكربتا السحب والمراقبة (`scrape.mjs` · `monitor.mjs`) ومولّد برمبتات الصور (`build_image_prompts.py`).
 
 ## 3. ملكية المجلدات
 
