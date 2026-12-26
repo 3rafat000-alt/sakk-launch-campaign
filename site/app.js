@@ -107,7 +107,7 @@ async function copyPrompt(id, btn) {
       ta.remove();
     }
     btn.textContent = "تم النسخ";
-    toast(`نُسخ البرمبت الكامل للصورة ${id} (${text.length} حرفاً).`, "ok");
+    toast(`نُسخ البرمبت للصورة ${id} (${text.length} حرفاً).`, "ok");
     setTimeout(() => { btn.textContent = original; btn.disabled = false; }, 1800);
   } catch (err) {
     btn.textContent = original;
