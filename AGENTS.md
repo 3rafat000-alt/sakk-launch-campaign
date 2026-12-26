@@ -22,7 +22,10 @@
 7. `prompt.md` — البرمبت الرئيسي الكامل (القواعد + نظام التصميم + معايير القبول).
 8. `canva-playbook.md` — خطوات التنفيذ في Canva والتصدير.
 9. `references/README.md` — المراجع البصرية وما يُؤخذ من كل واحدة.
-10. `assets/` وفق الحاجة.
+10. `monthly-plan.md` · `content-calendar.csv` · `publishing-playbook.md` — الخطة الشهرية وآلية النشر على X وInstagram وFacebook.
+11. `kripicard-feed/ANALYSIS.md` — تحليل مصدر التغذية البصري `@kripicard` (671 صورة) وما يُؤخذ منه وما لا يُؤخذ.
+12. `assets/` وفق الحاجة.
+13. `tools/kripicard/README.md` — سكربتا السحب والمراقبة (`scrape.mjs` · `monitor.mjs`).
 
 ## 3. ملكية المجلدات
 
