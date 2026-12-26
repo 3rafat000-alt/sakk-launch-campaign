@@ -20,6 +20,7 @@ import sys
 REPO = pathlib.Path(__file__).resolve().parents[2]
 DEFAULT_OUT = REPO / "image-prompts"
 FEED = REPO / "kripicard-feed"
+BASE_URL = "https://3rafat000-alt.github.io/sakk-launch-campaign"
 
 RULES = """## القواعد الكاملة لهوية صكّ (التزم بها حرفياً — هذه هي القواعد كاملة ولا ترجع إلى أي ملف آخر)
 
@@ -210,7 +211,7 @@ def build_prompt(item, idx, total, caption):
 4. **خلفية الصورة:** `#090A09` (داكنة، الافتراضي) أو `#F6F6F2` (فاتحة) — ثيم واحد بالكامل للصورة، ولا خلط بين الثيمين.
 5. **استعمل قواعد الهوية الكاملة أدناه حرفياً** (الشعار · الألوان · الخط · المسطّح · النصوص · التكوين).
 6. **الشعار الرسمي:** من ملفات `assets/logo/` المرفقة مع الحزمة — لا ترسمه يدوياً ولا تعِد رسمه ولا تغيّر لونه ولا تقلبه ولا تضع له ظلاً أو تدرجاً أو حداً.
-7. **الأصول المرفقة مع الصورة:** ملفات الشعار في `assets/logo/` (SVG + PNG)، الخطوط في `assets/fonts/`، والتوكنات في `assets/tokens/sakk-brand.tokens.json`.
+7. **الأصول المرفقة مع الصورة:** ملفات الشعار في `assets/logo/` (SVG + PNG)، الخطوط في `assets/fonts/`، والتوكنات في `assets/tokens/sakk-brand.tokens.json`. إن كنت تصل عبر الموقع فالملفات نفسها متاحة على `{BASE_URL}/assets/`.
 
 {RULES}
 {GATE}
@@ -270,6 +271,10 @@ def main():
 
 نظام برمبت واحد **لكل صورة** من صور مصدر التغذية `kripicard-feed/` ({total} صورة).
 كل ملف `.md` مستقل تماماً: يحتوي تفاصيل الصورة + **القواعد الكاملة لهوية صكّ** + بوابة القبول العشرة + عقد التسليم — **بلا أي إحالة إلى ملف برمبت آخر**.
+
+> **الموقع التفاعلي (GitHub Pages):** https://3rafat000-alt.github.io/sakk-launch-campaign/
+> **API:** https://3rafat000-alt.github.io/sakk-launch-campaign/site/api/index.json — وكل برمبت: `https://3rafat000-alt.github.io/sakk-launch-campaign/image-prompts/<id>.md`
+> **مهارة الوكيل:** https://3rafat000-alt.github.io/sakk-launch-campaign/skills/sakk-image-redesign/SKILL.md
 
 ## كيف تستخدمه
 1. اختر صورة — مثلاً من `index.csv` — وسلّم الصورة نفسها إلى الوكيل (الصورة ليست بحاجة لأن تُقرأ من الريبو).

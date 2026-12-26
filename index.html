@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#090a09" />
+    <meta name="description" content="معرض صور إطلاق صكّ — اختر صورة، نزّلها، وانسخ برمبت إعادة تصميمها باتجاه هوية صكّ." />
+    <title>صكّ — معرض الصور والبرمبتات</title>
+    <link rel="icon" type="image/svg+xml" href="./assets/logo/png/favicon.svg" />
+    <link rel="stylesheet" href="./site/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="./" aria-label="صكّ — معرض الصور والبرمبتات">
+          <img class="brand-lockup" src="./assets/logo/lockup/sakk-horizontal-on-dark.svg" alt="صكّ" />
+        </a>
+        <div class="header-text">
+          <h1>معرض الصور والبرمبتات</h1>
+          <p>
+            اختر صورة من مصدر التغذية، نزّلها، وانسخ برمبت إعادة تصميمها باتجاه هوية صكّ.
+            لكل صورة برمبت مستقل يحتوي القواعد الكاملة وبوابة القبول.
+          </p>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="controls" aria-label="تصفية الصور">
+        <div class="controls-row">
+          <label class="search-field">
+            <span class="sr-only">بحث</span>
+            <input id="search" type="search" placeholder="ابحث برقم الملف… مثال: 2136457455278174622_1" autocomplete="off" />
+          </label>
+          <button id="random-btn" type="button" class="btn primary">صورة عشوائية</button>
+        </div>
+        <div class="controls-row filters" role="group" aria-label="تصفية حسب الاتجاه">
+          <button type="button" class="chip" data-orientation="" aria-pressed="true">الكل</button>
+          <button type="button" class="chip" data-orientation="landscape" aria-pressed="false">أفقية</button>
+          <button type="button" class="chip" data-orientation="square" aria-pressed="false">مربعة</button>
+          <button type="button" class="chip" data-orientation="portrait" aria-pressed="false">عمودية</button>
+          <label class="caption-toggle">
+            <input id="only-caption" type="checkbox" />
+            <span>التي لها نص منشور فقط</span>
+          </label>
+        </div>
+        <p id="stats" class="stats" aria-live="polite">جارٍ تحميل الفهرس…</p>
+      </section>
+
+      <section id="grid" class="grid" aria-label="الصور"></section>
+
+      <p id="empty" class="empty" hidden>لا توجد نتائج مطابقة.</p>
+
+      <div class="load-more-wrap">
+        <button id="load-more" type="button" class="btn outline" hidden>عرض المزيد</button>
+      </div>
+
+      <section class="api-help" aria-labelledby="api-title">
+        <h2 id="api-title">للوكلاء — واجهة API</h2>
+        <p>
+          كل الصور والبرمبتات متاحة من هذا الموقع (GitHub Pages) كملفات ثابتة، بدون حاجة إلى استنساخ الريبو:
+        </p>
+        <pre class="code" dir="ltr"><code>BASE="https://3rafat000-alt.github.io/sakk-launch-campaign"
+
+# الفهرس الكامل (671 صورة)
+curl -s "$BASE/site/api/index.json"
+
+# تفاصيل صورة واحدة
+curl -s "$BASE/site/api/item/2136457455278174622_1.json"
+
+# تنزيل الصورة
+curl -sSL -o 2136457455278174622_1.jpg \
+  "$BASE/kripicard-feed/images/2136457455278174622_1.jpg"
+
+# جلب البرمبت الكامل (Markdown)
+curl -s "$BASE/image-prompts/2136457455278174622_1.md" -o 2136457455278174622_1.md</code></pre>
+        <ul class="api-links">
+          <li><a href="./site/api/index.json" target="_blank" rel="noopener">الفهرس <code>site/api/index.json</code></a></li>
+          <li><a href="./site/api/llms.txt" target="_blank" rel="noopener">دليل الوكلاء <code>site/api/llms.txt</code></a></li>
+          <li><a href="./skills/sakk-image-redesign/SKILL.md" target="_blank" rel="noopener">المهارة <code>skills/sakk-image-redesign/SKILL.md</code></a></li>
+          <li><a href="./image-prompts/README.md" target="_blank" rel="noopener">دليل البرمبتات <code>image-prompts/README.md</code></a></li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <img class="footer-mark" src="./assets/logo/mark/sakk-mark-on-dark.svg" alt="" aria-hidden="true" />
+        <p>صكّ — محفظتك الرقمية بالدولار، ببساطة ووضوح.</p>
+        <p class="fine">المصادر: <code>kripicard-feed/</code> · البرمبتات: <code>image-prompts/</code> · API: <code>site/api/index.json</code></p>
+      </div>
+    </footer>
+
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+    <script type="module" src="./site/app.js"></script>
+  </body>
+</html>

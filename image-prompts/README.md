@@ -3,6 +3,10 @@
 نظام برمبت واحد **لكل صورة** من صور مصدر التغذية `kripicard-feed/` (671 صورة).
 كل ملف `.md` مستقل تماماً: يحتوي تفاصيل الصورة + **القواعد الكاملة لهوية صكّ** + بوابة القبول العشرة + عقد التسليم — **بلا أي إحالة إلى ملف برمبت آخر**.
 
+> **الموقع التفاعلي (GitHub Pages):** https://3rafat000-alt.github.io/sakk-launch-campaign/
+> **API:** https://3rafat000-alt.github.io/sakk-launch-campaign/site/api/index.json — وكل برمبت: `https://3rafat000-alt.github.io/sakk-launch-campaign/image-prompts/<id>.md`
+> **مهارة الوكيل:** https://3rafat000-alt.github.io/sakk-launch-campaign/skills/sakk-image-redesign/SKILL.md
+
 ## كيف تستخدمه
 1. اختر صورة — مثلاً من `index.csv` — وسلّم الصورة نفسها إلى الوكيل (الصورة ليست بحاجة لأن تُقرأ من الريبو).
 2. أعط الوكيل محتوى الملف: `image-prompts/<status_id>_<photo>.md` (أو الرابط المباشر على GitHub).

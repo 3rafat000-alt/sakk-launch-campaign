@@ -1,0 +1,45 @@
+# SAKK Launch Campaign — Image Prompt API
+
+Base URL: https://3rafat000-alt.github.io/sakk-launch-campaign
+
+This site is the public interface for the SAKK launch image-redesign prompts.
+Every image has its own self-contained prompt (full SAKK brand rules, exact
+Arabic copy, acceptance gate and delivery contract).
+
+## Endpoints
+- Interactive gallery: https://3rafat000-alt.github.io/sakk-launch-campaign/
+- Catalog (JSON): https://3rafat000-alt.github.io/sakk-launch-campaign/site/api/index.json
+- One image (JSON): https://3rafat000-alt.github.io/sakk-launch-campaign/site/api/item/{id}.json
+- Prompt (Markdown, full rules): https://3rafat000-alt.github.io/sakk-launch-campaign/image-prompts/{id}.md
+- Image (JPG/PNG): use `image_url` from the catalog item
+- Agent skill: https://3rafat000-alt.github.io/sakk-launch-campaign/skills/sakk-image-redesign/SKILL.md
+- Logo assets: https://3rafat000-alt.github.io/sakk-launch-campaign/assets/logo/...
+- Fonts: https://3rafat000-alt.github.io/sakk-launch-campaign/assets/fonts/...
+- Tokens: https://3rafat000-alt.github.io/sakk-launch-campaign/assets/tokens/sakk-brand.tokens.json
+
+`id` format: `<status_id>_<photo>`, e.g. `2136457455278174622_1`.
+Catalog count: 671.
+
+## Quick start
+```bash
+BASE="https://3rafat000-alt.github.io/sakk-launch-campaign"
+# 1) catalog
+curl -s "$BASE/site/api/index.json" | head -c 400
+# 2) pick a random id (python3)
+python3 - <<'PY'
+import json, random, urllib.request
+d = json.load(urllib.request.urlopen("https://3rafat000-alt.github.io/sakk-launch-campaign/site/api/index.json"))
+print(random.choice(d["items"])["id"])
+PY
+# 3) one item
+curl -s "$BASE/site/api/item/2136457455278174622_1.json"
+# 4) download the image
+curl -sSL -o 2136457455278174622_1.jpg "$BASE/kripicard-feed/images/2136457455278174622_1.jpg"
+# 5) fetch the full prompt
+curl -s "$BASE/image-prompts/2136457455278174622_1.md" -o 2136457455278174622_1.md
+```
+
+## Rules
+- The prompt comes from the website API (the Markdown URL above), not from a repo clone.
+- Do not copy text, logo, photos or style from the @kripicard reference image; it is an idea reference only.
+- Official SAKK logo files only (never redraw), Arabic-only RTL, brand tokens only (`#C8FF00`, never `#B6FF00`), flat surfaces, no invented numbers/claims.

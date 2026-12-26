@@ -1,5 +1,9 @@
 # صكّ — حملة الإطلاق | SAKK Launch Campaign
 
+> **الموقع التفاعلي (GitHub Pages):** https://3rafat000-alt.github.io/sakk-launch-campaign/
+> **API للوكلاء:** https://3rafat000-alt.github.io/sakk-launch-campaign/site/api/index.json
+> **مهارة الوكيل (SKILLS):** https://3rafat000-alt.github.io/sakk-launch-campaign/skills/sakk-image-redesign/SKILL.md
+
 > حزمة تصميم كاملة للصور التسويقية لإطلاق **صكّ (SAKK)**: الهوية البصرية، نظام التصميم، الشعار، الشاشات، المكوّنات، النصوص الحرفية، المراجع البصرية، والبرمبت الكامل — جاهزة لوكيل ذكي ينفّذ التصاميم في **Canva**.
 
 ## فكرة المشروع
@@ -50,6 +54,8 @@
 | `publishing-playbook.md` | آلية النشر على X وInstagram وFacebook: الحسابات المتصلة في Composio، بوابات الموافقة، الجدولة، التصدير، الردود، الأعطال |
 | `kripicard-feed/` | **مصدر التغذية البصري** المسحوب من `@kripicard`: `images/` (671 صورة) + `media.json` + `posts.json` + `ANALYSIS.md` + `README.md` |
 | `image-prompts/` | **برمبت جاهز ومستقل لكل صورة** (671 ملفاً): تفاصيل الصورة + القواعد الكاملة لهوية صكّ + بوابة القبول + التسليم — بلا إحالة إلى أي ملف برمبت آخر، مع `index.csv` و`README.md` |
+| `index.html` + `site/` | **الموقع التفاعلي** (GitHub Pages): معرض الصور مع بحث وتصفية، زر **تنزيل الصورة** وزر **نسخ البرمبت** لكل صورة، وصفحة API للوكلاء. يحتوي `site/api/index.json` (671 عنصراً)، `site/api/item/<id>.json` (671 ملفاً)، `site/api/llms.txt` |
+| `skills/sakk-image-redesign/SKILL.md` | **مهارة الوكيل (SKILLS):** كيف يجلب الوكيل صورة عشوائية/محددة وبرمبتها الكامل من الموقع عبر الـ API ثم ينفّذ إعادة التصميم ويحفظ `output/redesign/<id>-sakk.png` وتقريره |
 | `tools/kripicard/` | `scrape.mjs` (سحب احترافي كامل قابل للاستئناف) · `monitor.mjs` (مراقبة مؤتمتة كل 15 دقيقة + commit/push إلى GitHub) · `README.md` |
 | `assets/` | **الشعار** (SVG + PNG شفاف)، **الخطوط** (woff2 + ملفات OFL)، **التوكنات** (JSON/CSS/contrast/scale)، **الأيقونات** (أخف) — قراءة فقط |
 | `references/` | لقطات الشاشات والموقع والمراجع البصرية مع «ما يُؤخذ من كل واحدة»، ووثائق الهوية، ومصادر النصوص — قراءة فقط |
@@ -129,5 +135,6 @@
 - [x] الخطة الشهرية الكاملة (31 يوماً × 3 منصات) + `content-calendar.csv` + `publishing-playbook.md`
 - [x] سكربت السحب الاحترافي + المراقب المؤتمت الذي يحدّث GitHub تلقائياً (`tools/kripicard/`)
 - [x] نظام برمبت مستقل لكل صورة من الصور الـ671 (`image-prompts/<status_id>_<photo>.md` + `index.csv`) — القواعد كاملة داخل كل ملف بلا إحالة خارجية
+- [x] موقع ويب تفاعلي على GitHub Pages (معرض + تنزيل الصورة + نسخ البرمبت + API) ومهارة وكيل `skills/sakk-image-redesign/SKILL.md`
 - [ ] التصاميم العشر في Canva (`output/`) — بانتظار تنفيذ الوكيل بعد كلمة «ابدأ»
 - [ ] ربط Canva MCP وقت التنفيذ (الرابط صالح 10 دقائق)

@@ -3,6 +3,16 @@
 > هذا الملف موجّه إلى الوكيل الذكي (Anthropic/Claude) الذي سينفّذ التصاميم في **Canva**.
 > اقرأه كاملاً، ثم اقرأ الملفات بالترتيب المحدد في القسم 2، ولا تنفّذ شيئاً قبل استلام كلمة «ابدأ» من المالك.
 
+## 0. الموقع العام والـ API (للوكلاء)
+
+- **الموقع التفاعلي:** https://3rafat000-alt.github.io/sakk-launch-campaign/
+- **الفهرس:** https://3rafat000-alt.github.io/sakk-launch-campaign/site/api/index.json
+- **البرمبت لكل صورة:** `https://3rafat000-alt.github.io/sakk-launch-campaign/image-prompts/<id>.md`
+- **تفاصيل صورة:** `https://3rafat000-alt.github.io/sakk-launch-campaign/site/api/item/<id>.json`
+- **دليل الوكلاء:** https://3rafat000-alt.github.io/sakk-launch-campaign/site/api/llms.txt
+- **المهارة:** https://3rafat000-alt.github.io/sakk-launch-campaign/skills/sakk-image-redesign/SKILL.md
+- `id` = `<status_id>_<photo>` (671 صورة). البرمبت والصورة يُجلبان من الموقع لا من استنساخ الريبو.
+
 ## 1. المهمة
 
 إنتاج **10 صور تسويقية لإطلاق «صكّ» (SAKK)** — محفظة رقمية عربية بالدولار الأمريكي — في Canva، بمقاسات محددة، وبهوية بصرية صارمة، ونصوص عربية حرفية، بلا أي اختراع أو إضافة.
@@ -25,8 +35,10 @@
 10. `monthly-plan.md` · `content-calendar.csv` · `publishing-playbook.md` — الخطة الشهرية وآلية النشر على X وInstagram وFacebook.
 11. `kripicard-feed/ANALYSIS.md` — تحليل مصدر التغذية البصري `@kripicard` (671 صورة) وما يُؤخذ منه وما لا يُؤخذ.
 12. `image-prompts/README.md` و`image-prompts/index.csv` — **نظام برمبت مستقل لكل صورة** (671 ملف `.md` يحتوي القواعد كاملة بلا إحالة خارجية).
-13. `assets/` وفق الحاجة.
-14. `tools/kripicard/README.md` — سكربتا السحب والمراقبة (`scrape.mjs` · `monitor.mjs`) ومولّد برمبتات الصور (`build_image_prompts.py`).
+13. `skills/sakk-image-redesign/SKILL.md` — **مهارة الوكيل** للوصول إلى الموقع وجلب الصورة والبرمبت عبر الـ API.
+14. `index.html` و`site/api/llms.txt` — الموقع التفاعلي وواجهة الـ API للوكلاء.
+15. `assets/` وفق الحاجة.
+16. `tools/kripicard/README.md` — سكربتا السحب والمراقبة (`scrape.mjs` · `monitor.mjs`) ومولّدا البرمبتات (`build_image_prompts.py`) والموقع (`build_site.py`).
 
 ## 3. ملكية المجلدات
 
