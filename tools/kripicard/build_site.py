@@ -98,7 +98,7 @@ def main():
 
     catalog = {
         "name": "SAKK Launch Campaign — Image Prompts",
-        "description": "Catalog of @kripicard source images with a self-contained SAKK redesign prompt for each image.",
+        "description": "Catalog of @kripicard source images with a short, self-contained SAKK redesign prompt for each image.",
         "base_url": BASE_URL,
         "site_url": f"{BASE_URL}/",
         "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
@@ -122,8 +122,9 @@ def main():
 Base URL: {BASE_URL}
 
 This site is the public interface for the SAKK launch image-redesign prompts.
-Every image has its own self-contained prompt (full SAKK brand rules, exact
-Arabic copy, acceptance gate and delivery contract).
+Every image has its own short, self-contained prompt: redesign the attached
+image the same way but for the SAKK brand (colors, typography, official logo,
+core rules, output contract).
 
 ## Endpoints
 - Interactive gallery: {BASE_URL}/

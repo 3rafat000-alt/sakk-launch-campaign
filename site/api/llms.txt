@@ -3,8 +3,9 @@
 Base URL: https://3rafat000-alt.github.io/sakk-launch-campaign
 
 This site is the public interface for the SAKK launch image-redesign prompts.
-Every image has its own self-contained prompt (full SAKK brand rules, exact
-Arabic copy, acceptance gate and delivery contract).
+Every image has its own short, self-contained prompt: redesign the attached
+image the same way but for the SAKK brand (colors, typography, official logo,
+core rules, output contract).
 
 ## Endpoints
 - Interactive gallery: https://3rafat000-alt.github.io/sakk-launch-campaign/
